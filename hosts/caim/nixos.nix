@@ -94,6 +94,13 @@ in
       openFirewall = true;
       signal.relayHosts = [ "100.120.100.93" ];
     };
+
+    openssh = {
+      enable = true;
+      ports = [ 2222 ];
+      openFirewall = true;
+      settings.AllowStreamLocalForwarding = "remote";
+    };
   };
 
   hardware.graphics = {
