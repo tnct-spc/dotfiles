@@ -29,6 +29,7 @@
     slurp
     wf-recorder
     wf-recorder-toggle
+    chromium
   ];
 
   services = {
