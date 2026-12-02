@@ -160,6 +160,27 @@
         "type": "github"
       }
     },
+    "hyprwhspr": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nixpkgs-llama": "nixpkgs-llama"
+      },
+      "locked": {
+        "lastModified": 1796091303,
+        "narHash": "sha256-RGF/sb4boKwTQLDpquseRSEazW0zvn0orAEfmEGP5+w=",
+        "owner": "goodroot",
+        "repo": "hyprwhspr",
+        "rev": "356fcc73586281b6cea2ad74102486fe341fc9d3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "goodroot",
+        "repo": "hyprwhspr",
+        "type": "github"
+      }
+    },
     "kanaemi": {
       "inputs": {
         "crane": "crane",
@@ -335,6 +356,22 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-llama": {
+      "locked": {
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -548,6 +585,7 @@
         "flake-parts": "flake-parts",
         "git-hooks": "git-hooks",
         "home-manager": "home-manager",
+        "hyprwhspr": "hyprwhspr",
         "kanaemi": "kanaemi",
         "kanaemi-dict": "kanaemi-dict",
         "niri-flake": "niri-flake",

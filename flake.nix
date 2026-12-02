@@ -46,6 +46,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     niri-flake.url = "github:epireyn/niri-flake";
+    hyprwhspr = {
+      url = "github:goodroot/hyprwhspr";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     xremap-flake = {
       url = "github:xremap/nix-flake";
       inputs = {

@@ -2,6 +2,7 @@
 {
   imports = [
     ./fonts.nix
+    ./speech-cpp.nix
     inputs.niri-flake.nixosModules.niri
   ];
 
