@@ -7,6 +7,10 @@
   security.pam.services.hyprlock = { };
 
   programs.dconf.enable = true;
+  programs.ydotool = {
+    enable = true;
+    group = "uinput";
+  };
 
   hardware = {
     bluetooth = {
