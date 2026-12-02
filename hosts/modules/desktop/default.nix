@@ -1,15 +1,22 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
   imports = [
     ./fonts.nix
+    inputs.niri-flake.nixosModules.niri
   ];
 
   security.pam.services.hyprlock = { };
 
-  programs.dconf.enable = true;
-  programs.ydotool = {
-    enable = true;
-    group = "uinput";
+  programs = {
+    dconf.enable = true;
+    niri = {
+      enable = true;
+      package = pkgs.niri-unstable;
+    };
+    ydotool = {
+      enable = true;
+      group = "uinput";
+    };
   };
 
   hardware = {

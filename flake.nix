@@ -45,17 +45,7 @@
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    niri-flake = {
-      url = "github:sodiboo/niri-flake";
-      inputs = {
-        niri-stable.follows = "";
-        niri-unstable.follows = "";
-        nixpkgs-stable.follows = "";
-        nixpkgs.follows = "nixpkgs";
-        xwayland-satellite-stable.follows = "";
-        xwayland-satellite-unstable.follows = "";
-      };
-    };
+    niri-flake.url = "github:epireyn/niri-flake";
     xremap-flake = {
       url = "github:xremap/nix-flake";
       inputs = {
