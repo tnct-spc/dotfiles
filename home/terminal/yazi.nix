@@ -103,6 +103,5 @@
     ripdrag
     _7zz
     udisks
-    util-linux
   ];
 }
