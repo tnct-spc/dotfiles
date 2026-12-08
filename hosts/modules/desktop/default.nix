@@ -12,7 +12,7 @@
     dconf.enable = true;
     niri = {
       enable = true;
-      package = pkgs.niri-unstable;
+      package = pkgs.niri;
     };
     ydotool = {
       enable = true;

@@ -8,7 +8,7 @@
     xwayland-satellite
   ];
 
-  programs.niri.package = pkgs.niri-unstable;
+  programs.niri.package = pkgs.niri;
 
   programs.niri.settings = {
     xwayland-satellite.enable = true;
