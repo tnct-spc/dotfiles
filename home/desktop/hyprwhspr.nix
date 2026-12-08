@@ -5,19 +5,17 @@
   ...
 }:
 let
-  hyprwhspr =
-    (inputs.hyprwhspr.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
-      python313 = pkgs.python313 // {
-        withPackages = select: pkgs.python313.withPackages (ps: select ps ++ [ ps.requests ]);
+  hyprwhspr = inputs.hyprwhspr.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
+    backends = {
+      rest-api = {
+        description = "a REST API endpoint";
+        runtime = null;
+        python = ps: [ ps.requests ];
+        wrapperArgs = [ ];
       };
-    }).overrideAttrs
-      (old: {
-        postPatch = (old.postPatch or "") + ''
-          substituteInPlace lib/src/installation.py \
-            --replace-fail "return normalize_backend(backend) in ('cpu', 'pywhispercpp')" \
-            "return normalize_backend(backend) in ('cpu', 'pywhispercpp', 'rest-api')"
-        '';
-      });
+    };
+    extraBackends = [ "rest-api" ];
+  };
 in
 {
   home.packages = [
